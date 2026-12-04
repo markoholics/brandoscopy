@@ -268,7 +268,6 @@ export default function HomePage() {
             We take on a small number of commissions each year. If the fit is right,
             we would like to hear from you.
           </p>
-          <Link href="/contact" className="btn btn-outline-white">Begin a Project →</Link>
         </div>
       </section>
 

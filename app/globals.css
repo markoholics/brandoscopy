@@ -116,13 +116,13 @@ button { font-family: inherit; cursor: pointer; }
   white-space: nowrap;
 }
 .btn-primary {
-  background: var(--vermilion);
-  color: #fff;
-  border-color: var(--vermilion);
+  background: var(--charcoal);
+  color: var(--ivory);
+  border-color: var(--charcoal);
 }
 .btn-primary:hover {
-  background: #b82e15;
-  border-color: #b82e15;
+  background: #2a2a2a;
+  border-color: #2a2a2a;
 }
 .btn-ghost {
   background: transparent;

@@ -308,11 +308,12 @@ button { font-family: inherit; cursor: pointer; }
   gap: 1rem;
   flex-wrap: wrap;
 }
-/* Visual column — no background; sculpture blends into page ivory via multiply */
+/* Visual column — ivory bg matches page; sculpture sits cleanly above the halo */
 .hero-visual {
   position: relative;
   min-height: calc(100svh - var(--header-h));
   overflow: hidden;
+  background: var(--ivory);
 }
 /* Vermilion halo disc sits behind the sculpture */
 .hero-circle {
@@ -326,12 +327,11 @@ button { font-family: inherit; cursor: pointer; }
   transform: translate(-50%, -50%);
   z-index: 0;
 }
-/* multiply: white bg of sculpture image becomes ivory; marble warms into the page */
+/* Sculpture sits above the halo — no blend mode so natural marble colours are preserved */
 .hero-image {
   z-index: 1 !important;
   object-fit: contain !important;
   object-position: center 12% !important;
-  mix-blend-mode: multiply;
 }
 
 @media (max-width: 1024px) {

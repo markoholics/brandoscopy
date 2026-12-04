@@ -271,18 +271,21 @@ button { font-family: inherit; cursor: pointer; }
 .hero {
   min-height: calc(100svh - var(--header-h));
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: stretch;
+  grid-template-columns: 42fr 58fr;
+  align-items: center;
+  background: var(--ivory);
   overflow: hidden;
 }
+/* Text column — no background of its own; inherits hero ivory */
 .hero-content {
-  background: var(--ivory);
-  padding: var(--section) var(--gutter) var(--section) max(var(--gutter), calc((100vw - var(--content-max)) / 2 + var(--gutter)));
+  padding: var(--section) clamp(2rem, 3vw, 4rem) var(--section) max(var(--gutter), calc((100vw - var(--content-max)) / 2 + var(--gutter)));
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
   gap: 2rem;
+  position: relative;
+  z-index: 2;
 }
 .hero-eyebrow {
   font-size: 0.75rem;
@@ -297,77 +300,54 @@ button { font-family: inherit; cursor: pointer; }
   font-size: clamp(1rem, 1.5vw, 1.1875rem);
   line-height: 1.65;
   color: #3a3a3a;
-  max-width: 46ch;
+  max-width: 44ch;
 }
 .hero-actions {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1rem;
   flex-wrap: wrap;
 }
+/* Visual column — no background; sculpture blends into page ivory via multiply */
 .hero-visual {
   position: relative;
-  background: #ffffff;
+  min-height: calc(100svh - var(--header-h));
   overflow: hidden;
-  min-height: 580px;
 }
+/* Vermilion halo disc sits behind the sculpture */
 .hero-circle {
   position: absolute;
-  width: clamp(280px, 38vw, 520px);
-  height: clamp(280px, 38vw, 520px);
+  width: clamp(360px, 46vw, 640px);
+  height: clamp(360px, 46vw, 640px);
   border-radius: 50%;
   background: var(--vermilion);
   left: 50%;
-  top: 42%;
+  top: 46%;
   transform: translate(-50%, -50%);
   z-index: 0;
 }
-/* hero-image is a Next.js fill image — object-fit set via style prop in JSX */
+/* multiply: white bg of sculpture image becomes ivory; marble warms into the page */
 .hero-image {
   z-index: 1 !important;
   object-fit: contain !important;
-  object-position: center center !important;
-  padding: 1.5rem;
+  object-position: center 12% !important;
+  mix-blend-mode: multiply;
 }
-.hero-secondary-cta {
-  font-size: 0.9375rem;
-  font-weight: 500;
-  color: var(--charcoal);
-  text-decoration: none;
-  border-bottom: 1px solid var(--charcoal);
-  padding-bottom: 2px;
-  transition: color 0.2s, border-color 0.2s;
-}
-.hero-secondary-cta:hover { color: var(--vermilion); border-color: var(--vermilion); }
 
+@media (max-width: 1024px) {
+  .hero { grid-template-columns: 1fr 1fr; }
+}
 @media (max-width: 900px) {
-  .hero {
-    grid-template-columns: 1fr;
-    align-items: stretch;
-    min-height: auto;
-  }
-  .hero-visual {
-    order: -1;
-    min-height: 320px;
-    max-height: 500px;
-  }
-  .hero-circle {
-    width: 55vw;
-    height: 55vw;
-    left: 55%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-  }
-  .hero-content {
-    order: 1;
-    padding: 2.5rem var(--gutter) 3.5rem;
-  }
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-visual { order: -1; min-height: 56vw; max-height: 480px; }
+  .hero-circle { width: 52vw; height: 52vw; left: 55%; top: 50%; transform: translate(-50%, -50%); }
+  .hero-content { order: 1; padding: 2.5rem var(--gutter) 4rem; }
 }
 @media (max-width: 540px) {
-  .hero-visual { min-height: 280px; max-height: 400px; }
-  .hero-circle { width: 60vw; height: 60vw; left: 60%; }
+  .hero-visual { min-height: 72vw; max-height: 380px; }
+  .hero-circle { width: 62vw; height: 62vw; left: 60%; }
   .t-hero { font-size: clamp(2.4rem, 10vw, 3.5rem); }
-  .hero-actions { gap: 1rem; }
+  .hero-actions { gap: 0.75rem; }
 }
 
 /* ─── Philosophy pillars ────────────────────────────────────── */

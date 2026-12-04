@@ -20,7 +20,7 @@ export default function StudioPage() {
       <div className="page-hero">
         <span className="section-label">The Studio</span>
         <h1 className="t-h1">
-          Eight years.<br />One <span>practice.</span>
+          Ten years.<br />One <span>practice.</span>
         </h1>
       </div>
 
@@ -33,7 +33,7 @@ export default function StudioPage() {
             in trends and templates when they deserved something built to last.
           </p>
           <p>
-            Over eight years, we have worked with more than sixty names across Indian
+            Over ten years, we have worked with more than sixty names across Indian
             television, film, fashion, hospitality, and business. The studio remains
             deliberately small. We work directly with every client, no intermediary layers,
             no junior-to-senior handoffs.
@@ -76,7 +76,7 @@ export default function StudioPage() {
 
           <div style={{ background: "var(--charcoal)", color: "var(--ivory)", padding: "2.5rem" }}>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "1px", background: "rgba(255,255,255,0.1)", marginBottom: "2rem" }}>
-              {[["8", "Years"], ["60+", "Names"], ["1", "Studio"]].map(([v, l]) => (
+              {[["10", "Years"], ["60+", "Names"], ["1", "Studio"]].map(([v, l]) => (
                 <div key={l} style={{ background: "var(--charcoal)", padding: "1.5rem 1rem", textAlign: "center" }}>
                   <p style={{ fontSize: "2.5rem", fontWeight: 700, color: "var(--vermilion)", letterSpacing: "-0.03em", lineHeight: 1 }}>{v}</p>
                   <p style={{ fontSize: "0.75rem", fontWeight: 500, letterSpacing: "0.1em", textTransform: "uppercase", color: "rgba(255,255,255,0.4)", marginTop: "0.4rem" }}>{l}</p>

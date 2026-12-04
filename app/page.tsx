@@ -194,7 +194,7 @@ export default function HomePage() {
 
               <div className="studio-stats">
                 <div className="stat-cell">
-                  <p className="stat-value">8</p>
+                  <p className="stat-value">10</p>
                   <p className="stat-label">Years</p>
                 </div>
                 <div className="stat-cell">

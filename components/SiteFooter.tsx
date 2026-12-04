@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export default function SiteFooter() {
-  const year = new Date().getFullYear();
+  const year = 2027;
   return (
     <footer className="site-footer">
       <div className="container">

@@ -64,13 +64,15 @@ export default function StudioPage() {
         </div>
 
         <div>
-          <div style={{ position: "relative", aspectRatio: "3/4", background: "var(--stone-light)", marginBottom: "1.5rem" }}>
+          <div style={{ position: "relative", aspectRatio: "4/3", background: "var(--stone-light)", marginBottom: "1.5rem" }}>
             <Image
               src="/studio-1.webp"
               alt="Brandoscopy studio"
               fill
-              sizes="(max-width:900px) 100vw, 40vw"
-              style={{ objectFit: "cover", filter: "grayscale(100%)" }}
+              priority
+              quality={100}
+              sizes="(max-width:900px) 100vw, 45vw"
+              style={{ objectFit: "cover", objectPosition: "center center", filter: "grayscale(100%)" }}
             />
           </div>
 

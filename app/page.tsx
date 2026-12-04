@@ -107,7 +107,39 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Selected Work ── */}
+
+      {/* ── Our Ethos ── */}
+      <section className="ethos-section">
+        <div className="container">
+          <span className="section-label" style={{ color: "rgba(255,255,255,0.5)" }}>Our Ethos</span>
+          <h2 className="t-h2" style={{ color: "var(--ivory)", marginBottom: "3.5rem" }}>
+            Three convictions.<br />One practice.
+          </h2>
+          <div className="ethos-grid">
+            <div className="ethos-item">
+              <p className="ethos-name">Aura</p>
+              <p className="ethos-desc">
+                A practice dedicated to public figures and cultural talent redefining what enduring fame looks like. Where visibility is already earned, we build the architecture that makes it last.
+              </p>
+            </div>
+            <div className="ethos-item">
+              <p className="ethos-name">Soma</p>
+              <p className="ethos-desc">
+                Reserved for luxury houses, cultural institutions, and heritage brands whose standing transcends the moment. We work at the precise intersection of legacy and longevity.
+              </p>
+            </div>
+            <div className="ethos-item">
+              <p className="ethos-name">Pneuma</p>
+              <p className="ethos-desc">
+                An independent editorial platform in development — the place where Aura and Soma converge. A magazine for the culture that quietly shapes both.
+              </p>
+              <span className="ethos-tag">Forthcoming</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Selected Work ── */
       <section className="work-section">
         <div className="container">
           <span className="section-label">Selected Work</span>

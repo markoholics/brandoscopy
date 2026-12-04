@@ -86,19 +86,23 @@ export default function HomePage() {
       {/* ── Philosophy ── */}
       <section className="pillars">
         <div className="container">
-          <span className="section-label" style={{ color: "rgba(255,255,255,0.4)" }}>
-            One Standard
-          </span>
-          <h2 className="t-h2" style={{ color: "var(--ivory)", maxWidth: "20ch" }}>
-            The principles we work by.
-          </h2>
-          <div className="pillars-grid">
-            {pillars.map((p) => (
-              <div key={p.name} className="pillar">
-                <p className="pillar-name">{p.name}</p>
-                <p className="pillar-desc">{p.desc}</p>
-              </div>
-            ))}
+          <div className="pillars-inner">
+            <div className="pillars-heading">
+              <span className="section-label" style={{ color: "rgba(255,255,255,0.4)" }}>
+                One Standard
+              </span>
+              <h2 className="t-h2" style={{ color: "var(--ivory)", marginTop: "1rem" }}>
+                The principles<br />we work by.
+              </h2>
+            </div>
+            <div className="pillars-grid">
+              {pillars.map((p) => (
+                <div key={p.name} className="pillar">
+                  <p className="pillar-name">{p.name}</p>
+                  <p className="pillar-desc">{p.desc}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

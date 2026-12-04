@@ -11,12 +11,12 @@ const services = [
   {
     num: "01",
     name: "Personal Brand Architecture",
-    desc: "For founders, executives, and emerging figures who need a coherent identity strategy — not just a polished bio and a logo, but a full narrative framework that positions them precisely within their industry and beyond.",
+    desc: "For founders, executives, and emerging figures who need a coherent identity strategy: not just a polished bio and a logo, but a full narrative framework that positions them precisely within their industry and beyond.",
   },
   {
     num: "02",
     name: "Celebrity & Public Figure Identity",
-    desc: "Full brand architecture for Indian television names, film actors, and cultural figures. We build the systems — visual, editorial, strategic — that allow talent to operate with intention at every level of their public life.",
+    desc: "Full brand architecture for Indian television names, film actors, and cultural figures. We build the systems (visual, editorial, strategic) that allow talent to operate with intention at every level of their public life.",
   },
   {
     num: "03",
@@ -32,9 +32,9 @@ const services = [
 
 const process = [
   { step: "Discovery", desc: "An initial conversation to understand the brief, the person, and the gap between where they are and where they need to be." },
-  { step: "Strategy", desc: "A positioning and narrative strategy document — the foundation every execution decision builds on." },
+  { step: "Strategy", desc: "A positioning and narrative strategy document, the foundation every execution decision builds on." },
   { step: "Identity", desc: "Visual language, editorial system, and brand architecture created to the precise standard the brief demands." },
-  { step: "Stewardship", desc: "Ongoing advisory and implementation support — because the most important work begins after the identity launches." },
+  { step: "Stewardship", desc: "Ongoing advisory and implementation support. The most important work begins after the identity launches." },
 ];
 
 export default function ServicesPage() {
@@ -43,7 +43,7 @@ export default function ServicesPage() {
       <div className="page-hero">
         <span className="section-label">Services</span>
         <h1 className="t-h1">
-          What we do — and<br /><span>how we do it.</span>
+          What we do,<br />and <span>how we do it.</span>
         </h1>
         <p style={{ marginTop: "1.5rem", fontSize: "1.0625rem", lineHeight: 1.7, color: "#3a3a3a", maxWidth: "54ch" }}>
           Every commission is different. The discipline is the same: clarity,

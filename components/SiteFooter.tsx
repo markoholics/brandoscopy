@@ -41,7 +41,7 @@ export default function SiteFooter() {
           <p className="footer-copy">
             © {year} Brandoscopy. All rights reserved.
           </p>
-          <p className="footer-copy">New Delhi, India</p>
+          <p className="footer-copy">Mumbai, India</p>
         </div>
       </div>
     </footer>

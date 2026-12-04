@@ -36,7 +36,7 @@ export async function submitEnquiry(
       from: "Brandoscopy Enquiry <enquiries@brandoscopy.in>",
       to: "office@brandoscopy.in",
       replyTo: email,
-      subject: `New enquiry from ${name}${organisation ? ` — ${organisation}` : ""}`,
+      subject: `New enquiry from ${name}${organisation ? ` (${organisation})` : ""}`,
       html: `
         <div style="font-family: Helvetica, Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 32px; color: #0B0B0B;">
           <div style="margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid #E8E4DC;">

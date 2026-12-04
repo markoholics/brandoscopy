@@ -5,7 +5,7 @@ import EnquiryForm from "@/components/EnquiryForm";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Brandoscopy — Reputation by Design",
+  title: "Brandoscopy - Reputation by Design",
   description:
     "A specialist brand studio working with celebrities, founders, and luxury houses. We build identities that endure.",
 };
@@ -40,7 +40,7 @@ const audience = [
   },
   {
     name: "Heritage brands",
-    desc: "Reinvention strategy and modern editorial identity for houses with legacy to preserve and new audiences to reach — without losing what made them.",
+    desc: "Reinvention strategy and modern editorial identity for houses with legacy to preserve and new audiences to reach, without losing what made them.",
   },
   {
     name: "Cultural icons",
@@ -57,7 +57,7 @@ export default function HomePage() {
       {/* ── Hero ── */}
       <section className="hero">
         <div className="hero-content">
-          <span className="hero-eyebrow">New Delhi · Est. 2017</span>
+          <span className="hero-eyebrow">Mumbai · Est. 2017</span>
           <h1 className="t-hero hero-headline">
             Reputation<br />by<br /><em>Design.</em>
           </h1>
@@ -74,7 +74,7 @@ export default function HomePage() {
           <div className="hero-circle" aria-hidden="true" />
           <Image
             src="/hero-main.jpg"
-            alt="A sculptural figure — editorial hero"
+            alt="A sculptural figure, classical marble bust"
             width={500}
             height={700}
             priority
@@ -182,7 +182,7 @@ export default function HomePage() {
                 Small by design.<br />Intentional by necessity.
               </h2>
               <p style={{ fontSize: "1.0625rem", lineHeight: 1.7, color: "#3a3a3a", maxWidth: "50ch", marginBottom: "2rem" }}>
-                Brandoscopy remains a tight, single-studio operation — taking no more than
+                Brandoscopy remains a tight, single-studio operation, taking no more than
                 a handful of commissions each year. This is not a limitation. It is the
                 practice.
               </p>
@@ -207,7 +207,7 @@ export default function HomePage() {
             <div className="studio-preview-img">
               <Image
                 src="/studio-1.jpg"
-                alt="Brandoscopy studio — an editorial desk environment"
+                alt="Brandoscopy studio, a creative editorial workspace"
                 fill
                 sizes="(max-width:900px) 100vw, 50vw"
                 style={{ objectFit: "cover" }}

@@ -5,11 +5,11 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Studio",
   description:
-    "Brandoscopy is a specialist brand studio based in New Delhi, working with celebrities, founders, and luxury houses since 2017.",
+    "Brandoscopy is a specialist brand studio based in Mumbai, working with celebrities, founders, and luxury houses since 2017.",
 };
 
 const values = [
-  { name: "Craft over volume", desc: "We take on a small number of commissions each year. Each one receives the full weight of the practice — not a team of juniors, not a process factory." },
+  { name: "Craft over volume", desc: "We take on a small number of commissions each year. Each one receives the full weight of the practice: not a team of juniors, not a process factory." },
   { name: "Substance over seasonality", desc: "Trends are for brands that need to follow. The names we work with set the conversation. We build identities designed to outlast the cycle." },
   { name: "Silence as standard", desc: "We do not use our clients' names to market ourselves. The work speaks, or the reputation does. Never both at once, never without permission." },
 ];
@@ -27,9 +27,9 @@ export default function StudioPage() {
       <div className="studio-page-body container">
         <div className="studio-page-story">
           <p>
-            Brandoscopy was founded in New Delhi in 2017 with a single conviction: that
+            Brandoscopy was founded in Mumbai in 2017 with a single conviction: that
             the most consequential personal and institutional brands in India were being
-            systematically underserved — dressed up in trends and templates when they
+            systematically underserved, dressed up in trends and templates when they
             deserved something built to last.
           </p>
           <p>
@@ -39,7 +39,7 @@ export default function StudioPage() {
             no junior-to-senior handoffs.
           </p>
           <p>
-            Our discipline is brand strategy and identity — but the work we actually do
+            Our discipline is brand strategy and identity, but the work we actually do
             is help exceptional people and organisations become legible to the world at
             the level they deserve.
           </p>
@@ -84,7 +84,7 @@ export default function StudioPage() {
               ))}
             </div>
             <p style={{ fontSize: "0.9375rem", color: "rgba(255,255,255,0.65)", lineHeight: 1.65 }}>
-              Based in New Delhi. Working across India and internationally.
+              Based in Mumbai. Working across India and internationally.
             </p>
             <a href="mailto:office@brandoscopy.in" style={{ display: "block", marginTop: "1rem", fontSize: "0.875rem", color: "var(--vermilion)", fontWeight: 600 }}>
               office@brandoscopy.in

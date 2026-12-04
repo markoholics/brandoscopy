@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Begin a project with Brandoscopy — a specialist brand studio in New Delhi.",
+  description: "Begin a project with Brandoscopy, a specialist brand studio in Mumbai.",
 };
 
 export default function ContactPage() {
@@ -37,14 +37,14 @@ export default function ContactPage() {
             <span style={{ color: "var(--vermilion)", marginTop: "0.15em", flexShrink: 0 }}>●</span>
             <div>
               <strong style={{ display: "block", marginBottom: "0.1rem" }}>Location</strong>
-              New Delhi, India
+              Mumbai, India
             </div>
           </li>
           <li style={{ display: "flex", gap: "1rem", fontSize: "0.9375rem", color: "#3a3a3a" }}>
             <span style={{ color: "var(--vermilion)", marginTop: "0.15em", flexShrink: 0 }}>●</span>
             <div>
               <strong style={{ display: "block", marginBottom: "0.1rem" }}>Availability</strong>
-              Limited commissions per year — currently accepting enquiries for 2025 / 2026.
+              Limited commissions per year. Currently accepting enquiries for 2025 / 2026.
             </div>
           </li>
         </ul>

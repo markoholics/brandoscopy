@@ -4,9 +4,9 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: { default: "Brandoscopy — Reputation by Design", template: "%s — Brandoscopy" },
+  title: { default: "Brandoscopy - Reputation by Design", template: "%s - Brandoscopy" },
   description:
-    "A specialist brand studio working with celebrities, founders, and luxury houses to build reputations that endure. New Delhi, India.",
+    "A specialist brand studio working with celebrities, founders, and luxury houses to build reputations that endure. Mumbai, India.",
   openGraph: {
     siteName: "Brandoscopy",
     locale: "en_IN",

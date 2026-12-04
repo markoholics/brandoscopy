@@ -21,7 +21,7 @@ export const projects: Project[] = [
     alt: "Sai Ketan Rao, seated and smiling, in front of gilt picture frames and a pleated lamp.",
     brief: "Full personal brand architecture for a rising Indian television name: identity, positioning, and digital presence.",
     story: [
-      "Sai Ketan Rao had built a substantial following through his work in Indian television, but his public identity had grown organically — without the architecture a name of his calibre deserved.",
+      "Sai Ketan Rao had built a substantial following through his work in Indian television, but his public identity had grown organically, without the architecture a name of his calibre deserved.",
       "We were brought in to design a coherent personal brand: one that reflected the depth, warmth and seriousness of the man behind the roles, while creating a scalable framework for his continued growth in the public eye.",
       "The work encompassed identity positioning, visual language, digital presence, and a long-horizon narrative strategy designed to compound over time.",
     ],
@@ -37,9 +37,9 @@ export const projects: Project[] = [
     alt: "A close portrait of a man looking down. Image copyright of Bombay Dreams.",
     brief: "Brand identity and spatial narrative for a boutique celebrity management agency rooted in the spirit of Bombay.",
     story: [
-      "Bombay Dreams is a boutique celebrity management agency that carries the spirit of its city — mercurial, ambitious, and deeply human. They needed a brand identity that matched the calibre of the names they represented.",
+      "Bombay Dreams is a boutique celebrity management agency that carries the spirit of its city: mercurial, ambitious, and deeply human. They needed a brand identity that matched the calibre of the names they represented.",
       "We built a brand language rooted in the romance and tension of Bombay itself: editorial, cinematic, and entirely distinct from the polished genericness that dominates the management landscape.",
-      "The result is an identity that holds its own in any room — alongside the talent it represents.",
+      "The result is an identity that holds its own in any room, alongside the talent it represents.",
     ],
     services: ["Brand Identity", "Spatial Narrative", "Editorial Direction"],
     hasImage: true,
@@ -54,7 +54,7 @@ export const projects: Project[] = [
     brief: "Category positioning and editorial identity for one of Delhi's most distinctive luxury interiors groups.",
     story: [
       "Amusing Interior had built a body of work that consistently exceeded the expectations of the luxury interiors market. What it lacked was an identity that communicated this at first glance.",
-      "We repositioned the studio at the top of its category: not just a design firm, but an authority in luxury living — one with a point of view sharp enough to attract the clients who value that distinction.",
+      "We repositioned the studio at the top of its category: not just a design firm, but an authority in luxury living, one with a point of view sharp enough to attract the clients who value that distinction.",
       "The editorial identity we created translates directly into every touchpoint: pitch decks, digital presence, photography direction, and the language used to describe their work.",
     ],
     services: ["Category Positioning", "Editorial Identity", "Photography Direction"],
@@ -69,9 +69,9 @@ export const projects: Project[] = [
     alt: "Manraj Singh Sarma looking down, in tinted glasses and a field jacket, beside a lit window blind.",
     brief: "Reputation architecture and strategic presence-building for a public figure stepping into the national conversation.",
     story: [
-      "Manraj Singh Sarma was stepping into a larger arena — one where reputation precedes every room you enter. The task was not simply to build a presence, but to build one that could carry weight at the national level.",
+      "Manraj Singh Sarma was stepping into a larger arena, one where reputation precedes every room you enter. The task was not simply to build a presence, but to build one that could carry weight at the national level.",
       "We designed a reputation architecture: a coherent narrative about who he is, what he stands for, and how that story should be told across different contexts and audiences.",
-      "The work is ongoing. Reputation at this level is never finished — it compounds, shifts, and demands continuous stewardship.",
+      "The work is ongoing. Reputation at this level is never finished: it compounds, shifts, and demands continuous stewardship.",
     ],
     services: ["Reputation Architecture", "Strategic Presence", "Narrative Strategy"],
     hasImage: true,
@@ -81,16 +81,16 @@ export const projects: Project[] = [
     name: "House of Dhatu",
     category: "Luxury Craft & Lifestyle",
     year: "2025",
-    image: "",
-    alt: "House of Dhatu — imagery pending approved assets.",
+    image: "/house-of-dhatu.jpg",
+    alt: "Golden brass ceremonial vessels from House of Dhatu, a luxury Indian craft and lifestyle brand.",
     brief: "A modern Indian lifestyle brand rooted in craft, material and timeless design.",
     story: [
       "House of Dhatu occupies a rare position: a modern Indian luxury brand that derives its authority entirely from the depth of its craft. In a market awash with superficial luxury, that authenticity is an extraordinary asset.",
-      "Our work centred on articulating that asset clearly and confidently — building a brand language that communicates the weight of Dhatu's materiality without ever explaining it too much.",
+      "Our work centred on articulating that asset clearly and confidently, building a brand language that communicates the weight of Dhatu's materiality without ever explaining it too much.",
       "The result is an identity that lets the craft speak, while giving it a frame worthy of the craftsmanship inside.",
     ],
     services: ["Brand Identity", "Lifestyle Positioning", "Editorial Direction"],
-    hasImage: false,
+    hasImage: true,
   },
 ];
 

@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected commissions by Brandoscopy — celebrity identity, luxury brand, and reputation work.",
+    "Selected commissions by Brandoscopy: celebrity identity, luxury brand, and reputation work.",
 };
 
 export default function WorkPage() {

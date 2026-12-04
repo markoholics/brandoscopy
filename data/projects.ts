@@ -18,7 +18,7 @@ export const projects: Project[] = [
     category: "Celebrity Identity",
     year: "2025",
     image: "/sai-ketan-rao.jpg",
-    alt: "Sai Ketan Rao, seated and smiling, in front of gilt picture frames and a pleated lamp.",
+    alt: "Sai Ketan Rao, seated in a red jacket, against a neutral cream background.",
     brief: "Full personal brand architecture for a rising Indian television name: identity, positioning, and digital presence.",
     story: [
       "Sai Ketan Rao had built a substantial following through his work in Indian television, but his public identity had grown organically, without the architecture a name of his calibre deserved.",
@@ -50,7 +50,7 @@ export const projects: Project[] = [
     category: "Luxury Interiors",
     year: "2025",
     image: "/amusing-interior.jpg",
-    alt: "A dark living room: a vase of bare branches on a stone table, a low sofa, a fluted wall lit from below.",
+    alt: "A sculptural ceramic vessel with multiple faces atop a deep red lacquered wave console, for Amusing Interior.",
     brief: "Category positioning and editorial identity for one of Delhi's most distinctive luxury interiors groups.",
     story: [
       "Amusing Interior had built a body of work that consistently exceeded the expectations of the luxury interiors market. What it lacked was an identity that communicated this at first glance.",

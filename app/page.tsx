@@ -1,25 +1,245 @@
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import PrinciplesSection from "@/components/PrinciplesSection";
-import WorkSection from "@/components/WorkSection";
-import ServicesSection from "@/components/ServicesSection";
-import StudioSection from "@/components/StudioSection";
-import ContactSection from "@/components/ContactSection";
-import Footer from "@/components/Footer";
+import Image from "next/image";
+import Link from "next/link";
+import { projects } from "@/data/projects";
+import EnquiryForm from "@/components/EnquiryForm";
+import type { Metadata } from "next";
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: "Brandoscopy — Reputation by Design",
+  description:
+    "A specialist brand studio working with celebrities, founders, and luxury houses. We build identities that endure.",
+};
+
+const pillars = [
+  {
+    name: "Discretion",
+    desc: "Half of our clients we will never name. The other half came to us because of those we never named.",
+  },
+  {
+    name: "Editorial Eye",
+    desc: "Every touchpoint is treated as intentional: magazine-spread quality, designed to be remembered long after the moment passes.",
+  },
+  {
+    name: "Long Horizon",
+    desc: "We build identities meant to outlast trends. Substance over seasonality. The work we deliver is chic and classic.",
+  },
+];
+
+const audience = [
+  {
+    name: "Celebrities",
+    desc: "Personal brand architecture for Indian television names, film actors, and cultural figures whose reputation has outgrown their media presence.",
+  },
+  {
+    name: "Founders",
+    desc: "Positioning and narrative strategy for entrepreneurs and business leaders who need to operate as both operator and public figure simultaneously.",
+  },
+  {
+    name: "Luxury houses",
+    desc: "Brand identity and editorial direction for hospitality groups, interiors studios, and lifestyle brands that sit at the top of their category.",
+  },
+  {
+    name: "Heritage brands",
+    desc: "Reinvention strategy and modern editorial identity for houses with legacy to preserve and new audiences to reach — without losing what made them.",
+  },
+  {
+    name: "Cultural icons",
+    desc: "Long-horizon reputation strategy for public figures whose influence spans industries, geographies, and the cultural conversation itself.",
+  },
+];
+
+const topThree = projects.slice(0, 3);
+const bottomTwo = projects.slice(3, 5);
+
+export default function HomePage() {
   return (
     <>
-      <Navbar />
-      <main>
-        <HeroSection />
-        <PrinciplesSection />
-        <WorkSection />
-        <ServicesSection />
-        <StudioSection />
-        <ContactSection />
-      </main>
-      <Footer />
+      {/* ── Hero ── */}
+      <section className="hero">
+        <div className="hero-content">
+          <span className="hero-eyebrow">New Delhi · Est. 2017</span>
+          <h1 className="t-hero hero-headline">
+            Reputation<br />by<br /><em>Design.</em>
+          </h1>
+          <p className="hero-body">
+            A specialist brand studio working with celebrities, founders, and luxury
+            houses to build identities and reputations that endure.
+          </p>
+          <div className="hero-actions">
+            <Link href="/contact" className="btn btn-primary">Begin a Project →</Link>
+            <Link href="/work" className="btn btn-ghost">View Selected Work</Link>
+          </div>
+        </div>
+        <div className="hero-visual">
+          <div className="hero-circle" aria-hidden="true" />
+          <Image
+            src="/hero-main.jpg"
+            alt="A sculptural figure — editorial hero"
+            width={500}
+            height={700}
+            priority
+            className="hero-image"
+          />
+        </div>
+      </section>
+
+      {/* ── Philosophy ── */}
+      <section className="pillars">
+        <div className="container">
+          <span className="section-label" style={{ color: "rgba(255,255,255,0.4)" }}>
+            One Standard
+          </span>
+          <h2 className="t-h2" style={{ color: "var(--ivory)", maxWidth: "20ch" }}>
+            The principles we work by.
+          </h2>
+          <div className="pillars-grid">
+            {pillars.map((p) => (
+              <div key={p.name} className="pillar">
+                <p className="pillar-name">{p.name}</p>
+                <p className="pillar-desc">{p.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Selected Work ── */}
+      <section className="work-section">
+        <div className="container">
+          <span className="section-label">Selected Work</span>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "2rem", flexWrap: "wrap" }}>
+            <h2 className="t-h2" style={{ maxWidth: "20ch" }}>
+              A handful of names we can share.
+            </h2>
+            <Link href="/work" className="btn btn-outline" style={{ flexShrink: 0 }}>
+              View all work →
+            </Link>
+          </div>
+
+          <div className="work-grid" style={{ marginTop: "3rem" }}>
+            {topThree.map((p) => (
+              <Link key={p.slug} href={`/work/${p.slug}`} className="work-card">
+                <div className="work-card-img">
+                  {p.hasImage ? (
+                    <Image src={p.image} alt={p.alt} fill sizes="(max-width:900px) 50vw, 33vw" style={{ objectFit: "cover" }} />
+                  ) : (
+                    <div className="work-card-placeholder">Imagery pending</div>
+                  )}
+                </div>
+                <div className="work-card-info">
+                  <p className="work-card-cat">{p.category}</p>
+                  <p className="work-card-name">{p.name}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          <div className="work-grid-lower">
+            {bottomTwo.map((p) => (
+              <Link key={p.slug} href={`/work/${p.slug}`} className="work-card">
+                <div className="work-card-img">
+                  {p.hasImage ? (
+                    <Image src={p.image} alt={p.alt} fill sizes="(max-width:900px) 100vw, 50vw" style={{ objectFit: "cover" }} />
+                  ) : (
+                    <div className="work-card-placeholder">Imagery pending</div>
+                  )}
+                </div>
+                <div className="work-card-info">
+                  <p className="work-card-cat">{p.category}</p>
+                  <p className="work-card-name">{p.name}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Who We Work With ── */}
+      <section className="audience-section">
+        <div className="container">
+          <span className="section-label">Who We Work With</span>
+          <h2 className="t-h2" style={{ maxWidth: "24ch" }}>
+            Our portfolio of clientele.
+          </h2>
+          <ul className="audience-list">
+            {audience.map((a) => (
+              <li key={a.name} className="audience-item">
+                <p className="audience-name">{a.name}</p>
+                <p className="audience-desc">{a.desc}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ── Studio preview ── */}
+      <section className="studio-preview">
+        <div className="container">
+          <div className="studio-preview-inner">
+            <div>
+              <span className="section-label">The Studio</span>
+              <h2 className="t-h2" style={{ marginBottom: "1.5rem" }}>
+                Small by design.<br />Intentional by necessity.
+              </h2>
+              <p style={{ fontSize: "1.0625rem", lineHeight: 1.7, color: "#3a3a3a", maxWidth: "50ch", marginBottom: "2rem" }}>
+                Brandoscopy remains a tight, single-studio operation — taking no more than
+                a handful of commissions each year. This is not a limitation. It is the
+                practice.
+              </p>
+              <Link href="/studio" className="btn btn-outline">About the Studio →</Link>
+
+              <div className="studio-stats">
+                <div className="stat-cell">
+                  <p className="stat-value">8</p>
+                  <p className="stat-label">Years</p>
+                </div>
+                <div className="stat-cell">
+                  <p className="stat-value">60+</p>
+                  <p className="stat-label">Names</p>
+                </div>
+                <div className="stat-cell">
+                  <p className="stat-value">1</p>
+                  <p className="stat-label">Studio</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="studio-preview-img">
+              <Image
+                src="/studio-1.jpg"
+                alt="Brandoscopy studio — an editorial desk environment"
+                fill
+                sizes="(max-width:900px) 100vw, 50vw"
+                style={{ objectFit: "cover" }}
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Enquiry CTA ── */}
+      <section className="enquiry-band">
+        <div className="container">
+          <span className="section-label" style={{ color: "rgba(255,255,255,0.4)" }}>
+            Begin
+          </span>
+          <h2 className="t-h2" style={{ color: "var(--ivory)", marginBottom: "1.5rem" }}>
+            Every commission starts<br />with a conversation.
+          </h2>
+          <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "1.0625rem", maxWidth: "46ch", margin: "0 auto 2.5rem" }}>
+            We take on a small number of commissions each year. If the fit is right,
+            we would like to hear from you.
+          </p>
+          <Link href="/contact" className="btn btn-outline-white">Begin a Project →</Link>
+        </div>
+      </section>
+
+      {/* ── Enquiry form inline ── */}
+      <section style={{ background: "var(--charcoal)", padding: "0 var(--gutter) var(--section)" }}>
+        <div style={{ maxWidth: "680px", margin: "0 auto" }}>
+          <EnquiryForm />
+        </div>
+      </section>
     </>
   );
 }

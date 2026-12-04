@@ -1,35 +1,26 @@
 import type { Metadata } from "next";
-import { GeistSans } from "geist/font/sans";
-import { Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
-
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-  display: "swap",
-});
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "BrandoScopy · Brand Atelier, Mumbai",
+  title: { default: "Brandoscopy — Reputation by Design", template: "%s — Brandoscopy" },
   description:
-    "An independent brand atelier in Mumbai, founded by Mohammad H. Rahman. We sculpt personal and luxury brands.",
-  keywords: "brand atelier, personal branding, luxury brands, Mumbai, India, BrandoScopy",
+    "A specialist brand studio working with celebrities, founders, and luxury houses to build reputations that endure. New Delhi, India.",
+  openGraph: {
+    siteName: "Brandoscopy",
+    locale: "en_IN",
+    type: "website",
+  },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${GeistSans.variable} ${cormorant.variable}`}>
-      <body
-        className="min-h-screen"
-        style={{ background: "#FAF6EE", color: "#2c1215", fontFamily: "var(--font-geist-sans), 'Helvetica Neue', Helvetica, Arial, sans-serif" }}
-      >
-        {children}
+    <html lang="en">
+      <body>
+        <SiteHeader />
+        <main>{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );

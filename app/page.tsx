@@ -67,7 +67,7 @@ export default function HomePage() {
           </p>
           <div className="hero-actions">
             <Link href="/contact" className="btn btn-vermilion">Begin a Project →</Link>
-            <Link href="/work" className="hero-secondary-cta">View Selected Work</Link>
+            <Link href="/work" className="btn btn-primary">View Selected Work</Link>
           </div>
         </div>
         <div className="hero-visual">

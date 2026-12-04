@@ -827,8 +827,8 @@ button { font-family: inherit; cursor: pointer; }
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  background: var(--charcoal);
-  color: var(--ivory);
+  background: var(--ivory);
+  color: var(--charcoal);
 }
 .work-featured-name {
   font-size: clamp(2rem, 5vw, 3.5rem);
@@ -836,10 +836,10 @@ button { font-family: inherit; cursor: pointer; }
   letter-spacing: -0.03em;
   line-height: 1.0;
   margin: 0.75rem 0 1rem;
-  color: var(--ivory);
+  color: var(--charcoal);
 }
 .work-featured-info .work-page-card-cat { color: var(--vermilion); margin-bottom: 0; }
-.work-featured-info .work-page-card-brief { color: rgba(255,255,255,0.65); max-width: 44ch; }
+.work-featured-info .work-page-card-brief { color: #3a3a3a; max-width: 44ch; }
 .work-featured-link {
   display: inline-block;
   margin-top: 2rem;

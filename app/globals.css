@@ -124,6 +124,15 @@ button { font-family: inherit; cursor: pointer; }
   background: #2a2a2a;
   border-color: #2a2a2a;
 }
+.btn-vermilion {
+  background: var(--vermilion);
+  color: #fff;
+  border-color: var(--vermilion);
+}
+.btn-vermilion:hover {
+  background: #c03218;
+  border-color: #c03218;
+}
 .btn-ghost {
   background: transparent;
   color: var(--charcoal);
@@ -301,24 +310,28 @@ button { font-family: inherit; cursor: pointer; }
   justify-content: center;
   height: 100%;
   min-height: 580px;
+  background: #fff;
 }
 .hero-circle {
   position: absolute;
-  width: clamp(300px, 42vw, 580px);
-  height: clamp(300px, 42vw, 580px);
+  width: clamp(240px, 34vw, 480px);
+  height: clamp(240px, 34vw, 480px);
   border-radius: 50%;
   background: var(--vermilion);
-  right: 5%;
+  opacity: 0.85;
+  right: 10%;
   top: 50%;
   transform: translateY(-50%);
+  filter: blur(2px);
 }
 .hero-image {
   position: relative;
   z-index: 1;
-  width: clamp(260px, 36vw, 500px);
-  height: clamp(360px, 50vw, 700px);
-  object-fit: cover;
-  object-position: center top;
+  width: clamp(280px, 38vw, 520px);
+  height: clamp(360px, 50vw, 680px);
+  object-fit: contain;
+  object-position: center center;
+  mix-blend-mode: multiply;
 }
 .hero-secondary-cta {
   font-size: 0.9375rem;
@@ -337,26 +350,39 @@ button { font-family: inherit; cursor: pointer; }
     min-height: auto;
   }
   .hero-visual {
-    min-height: 50vw;
-    max-height: 420px;
+    order: -1;
+    min-height: 300px;
+    max-height: 480px;
+    padding-block: 2rem;
   }
   .hero-circle {
-    width: 70vw;
-    height: 70vw;
+    width: 60vw;
+    height: 60vw;
     right: auto;
     left: 50%;
     transform: translate(-50%, -50%);
   }
   .hero-image {
-    width: 55vw;
-    height: 70vw;
-    max-height: 380px;
+    width: 70vw;
+    height: auto;
+    max-height: 420px;
   }
   .hero-content {
     order: 1;
-    padding: 3rem var(--gutter);
+    padding: 2.5rem var(--gutter) 3.5rem;
   }
-  .hero-visual { order: 2; }
+}
+@media (max-width: 540px) {
+  .hero-visual {
+    min-height: 260px;
+    max-height: 380px;
+  }
+  .hero-image {
+    width: 80vw;
+  }
+  .t-hero {
+    font-size: clamp(2.4rem, 10vw, 3.5rem);
+  }
 }
 
 /* ─── Philosophy pillars ────────────────────────────────────── */
@@ -619,6 +645,12 @@ button { font-family: inherit; cursor: pointer; }
 }
 @media (max-width: 900px) {
   .studio-preview-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .studio-preview-img { aspect-ratio: 16/9; max-height: 420px; }
+}
+@media (max-width: 540px) {
+  .studio-stats { grid-template-columns: repeat(3, 1fr); }
+  .stat-cell { padding: 1.25rem 0.75rem; }
+  .stat-value { font-size: 2rem; }
 }
 
 /* ─── Enquiry / CTA section ─────────────────────────────────── */
@@ -998,6 +1030,15 @@ button { font-family: inherit; cursor: pointer; }
 .contact-form-wrap .field label { color: rgba(255,255,255,0.5); }
 
 @media (max-width: 900px) { .contact-page { grid-template-columns: 1fr; gap: 3rem; } }
+@media (max-width: 540px) {
+  .contact-form-wrap { padding: 2rem 1.5rem; }
+  .page-hero { padding: 3rem var(--gutter) 2.5rem; }
+  .enquiry-band { padding-block: 3rem; }
+  .ethos-item { padding: 2rem 1.5rem; }
+  .pillar { padding: 2rem 1.5rem; }
+  .work-card-info { padding: 1rem 0 0; }
+  .hero-actions { gap: 1.25rem; }
+}
 
 /* ─── Reveal animation ──────────────────────────────────────── */
 @media (prefers-reduced-motion: no-preference) {

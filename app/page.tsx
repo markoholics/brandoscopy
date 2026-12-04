@@ -73,10 +73,10 @@ export default function HomePage() {
         <div className="hero-visual">
           <div className="hero-circle" aria-hidden="true" />
           <Image
-            src="/hero-main.jpg"
-            alt="A sculptural figure, classical marble bust"
+            src="/hero-marble.webp"
+            alt="A classical marble bust, gazing upward"
             width={500}
-            height={700}
+            height={650}
             priority
             className="hero-image"
           />
@@ -113,7 +113,7 @@ export default function HomePage() {
         <div className="container">
           <span className="section-label" style={{ color: "rgba(255,255,255,0.5)" }}>Our Ethos</span>
           <h2 className="t-h2" style={{ color: "var(--ivory)", marginBottom: "3.5rem" }}>
-            Three convictions.<br />One practice.
+            The values we live by.
           </h2>
           <div className="ethos-grid">
             <div className="ethos-item">

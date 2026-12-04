@@ -71,7 +71,7 @@ export default function EnquiryForm() {
       )}
 
       <div style={{ marginTop: "1.5rem" }}>
-        <button type="submit" className="btn btn-primary" disabled={pending}>
+        <button type="submit" className="btn btn-vermilion" disabled={pending}>
           {pending ? "Sending…" : "Send Enquiry →"}
         </button>
       </div>

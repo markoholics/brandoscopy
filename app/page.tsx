@@ -66,7 +66,7 @@ export default function HomePage() {
             people and houses whose names already carry weight.
           </p>
           <div className="hero-actions">
-            <Link href="/contact" className="btn btn-primary">Begin a Project →</Link>
+            <Link href="/contact" className="btn btn-vermilion">Begin a Project →</Link>
             <Link href="/work" className="hero-secondary-cta">View Selected Work</Link>
           </div>
         </div>

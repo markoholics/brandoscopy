@@ -45,7 +45,6 @@ export default function WorkPage() {
             <p className="work-page-card-cat">{featured.category} · {featured.year}</p>
             <h2 className="work-featured-name">{featured.name}</h2>
             <p className="work-page-card-brief">{featured.brief}</p>
-            <span className="work-featured-link">View case study →</span>
           </div>
         </Link>
 

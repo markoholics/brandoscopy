@@ -57,7 +57,7 @@ export default function HomePage() {
       {/* ── Hero ── */}
       <section className="hero">
         <div className="hero-content">
-          <span className="hero-eyebrow">Mumbai · Est. 2017</span>
+          <span className="hero-eyebrow">Mumbai · Estd. 2017</span>
           <h1 className="hero-headline">
             We sculpt luxury<br />and personal<br /><em>brands.</em>
           </h1>

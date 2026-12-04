@@ -43,7 +43,7 @@ export default function StudioPage() {
             is help exceptional people and organisations become legible to the world at
             the level they deserve.
           </p>
-          <p style={{ fontWeight: 700, fontStyle: "italic", fontSize: "1.0625rem", color: "var(--vermilion)", marginTop: "2rem" }}>
+          <p style={{ fontWeight: 700, fontSize: "1.0625rem", color: "var(--vermilion)", marginTop: "2rem" }}>
             "Half of our clients we will never name. The other half came to us because of
             those we never named."
           </p>

@@ -183,7 +183,7 @@ export default function HomePage() {
             <div>
               <span className="section-label">The Studio</span>
               <h2 className="t-h2" style={{ marginBottom: "1.5rem" }}>
-                Small by design.<br />Intentional by necessity.
+                Lean by design.<br />Intentional by principle.
               </h2>
               <p style={{ fontSize: "1.0625rem", lineHeight: 1.7, color: "#3a3a3a", maxWidth: "50ch", marginBottom: "2rem" }}>
                 Brandoscopy remains a tight, single-studio operation, taking no more than

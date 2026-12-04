@@ -34,35 +34,57 @@ export default async function CaseStudyPage({
   return (
     <>
       <article>
-        <div className="case-hero container">
-          <p className="case-breadcrumb">
-            <Link href="/work">Work</Link> / {project.category}
-          </p>
-          <h1 className="t-h1 case-headline">
-            {project.name}<span>.</span>
-          </h1>
-          <p className="case-lead">{project.brief}</p>
-        </div>
-
-        {project.hasImage && (
-          <div style={{ position: "relative", width: "100%", aspectRatio: "16/7", background: "var(--stone-light)" }}>
-            <Image
-              src={project.image}
-              alt={project.alt}
-              fill
-              priority
-              sizes="100vw"
-              style={{ objectFit: "cover", filter: "grayscale(100%)" }}
-            />
-          </div>
-        )}
-        {!project.hasImage && (
-          <div style={{ width: "100%", aspectRatio: "16/7", background: "var(--stone-light)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-            <p style={{ fontSize: "0.75rem", letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--stone)" }}>
-              Imagery pending approved assets
+        {/* Split hero: text left, image right */}
+        <div className="case-split-hero">
+          <div className="case-split-text">
+            <p className="case-breadcrumb">
+              <Link href="/work">Work</Link> / {project.category}
             </p>
+            <h1 className="t-h1 case-headline">
+              {project.name}<span>.</span>
+            </h1>
+            <p className="case-lead">{project.brief}</p>
+
+            <dl className="case-meta case-meta-hero">
+              <div>
+                <dt>Category</dt>
+                <dd>{project.category}</dd>
+              </div>
+              <div>
+                <dt>Year</dt>
+                <dd>{project.year}</dd>
+              </div>
+              <div>
+                <dt>Services</dt>
+                <dd>
+                  {project.services.map((s, i) => (
+                    <span key={s}>{s}{i < project.services.length - 1 ? ", " : ""}</span>
+                  ))}
+                </dd>
+              </div>
+            </dl>
           </div>
-        )}
+
+          <div className="case-split-img">
+            {project.hasImage ? (
+              <Image
+                src={project.image}
+                alt={project.alt}
+                fill
+                priority
+                quality={100}
+                sizes="(max-width: 900px) 100vw, 55vw"
+                style={{ objectFit: "cover", objectPosition: "center top" }}
+              />
+            ) : (
+              <div style={{ width: "100%", height: "100%", background: "var(--stone-light)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <p style={{ fontSize: "0.75rem", letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--stone)" }}>
+                  Imagery pending
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
 
         <div className="case-body">
           <div className="case-story">

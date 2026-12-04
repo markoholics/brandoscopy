@@ -9,8 +9,8 @@ export default function SiteFooter() {
           <div className="footer-brand footer-col">
             <span className="wordmark">BRANDOSCOPY<span>.</span></span>
             <p className="footer-tagline">
-              Reputation by design.<br />
-              Discretion by default.
+              Lean by design.<br />
+              Intentional by principle.
             </p>
           </div>
 

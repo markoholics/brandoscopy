@@ -38,7 +38,7 @@ export default function WorkPage() {
               fill
               sizes="100vw"
               priority
-              style={{ objectFit: "cover", objectPosition: "center top" }}
+              style={{ objectFit: "cover", objectPosition: featured.objectPosition ?? "center top" }}
             />
           </div>
           <div className="work-featured-info">

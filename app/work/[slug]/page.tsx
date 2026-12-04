@@ -74,7 +74,7 @@ export default async function CaseStudyPage({
                 priority
                 quality={100}
                 sizes="(max-width: 900px) 100vw, 55vw"
-                style={{ objectFit: "cover", objectPosition: "center top" }}
+                style={{ objectFit: "cover", objectPosition: project.objectPosition ?? "center top" }}
               />
             ) : (
               <div style={{ width: "100%", height: "100%", background: "var(--stone-light)", display: "flex", alignItems: "center", justifyContent: "center" }}>

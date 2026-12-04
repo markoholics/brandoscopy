@@ -9,6 +9,7 @@ export type Project = {
   story: string[];
   services: string[];
   hasImage: boolean;
+  objectPosition?: string;
 };
 
 export const projects: Project[] = [
@@ -43,6 +44,7 @@ export const projects: Project[] = [
     ],
     services: ["Brand Identity", "Spatial Narrative", "Editorial Direction"],
     hasImage: true,
+    objectPosition: "center 60%",
   },
   {
     slug: "amusing-interior",

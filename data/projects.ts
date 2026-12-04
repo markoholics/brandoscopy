@@ -65,7 +65,7 @@ export const projects: Project[] = [
     name: "Manraj Singh Sarma",
     category: "Public Figure",
     year: "2025",
-    image: "/manraj-singh-sarma.jpg",
+    image: "/manraj-singh-sarma.webp",
     alt: "Manraj Singh Sarma looking down, in tinted glasses and a field jacket, beside a lit window blind.",
     brief: "Reputation architecture and strategic presence-building for a public figure stepping into the national conversation.",
     story: [

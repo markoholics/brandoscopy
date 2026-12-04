@@ -116,19 +116,22 @@ export default function HomePage() {
           </h2>
           <div className="ethos-grid">
             <div className="ethos-item">
-              <p className="ethos-name">Aura</p>
+              <p className="ethos-name">ΑΥΡΑ</p>
+              <p className="ethos-name-latin">Aura</p>
               <p className="ethos-desc">
                 A practice dedicated to public figures and cultural talent redefining what enduring fame looks like. Where visibility is already earned, we build the architecture that makes it last.
               </p>
             </div>
             <div className="ethos-item">
-              <p className="ethos-name">Soma</p>
+              <p className="ethos-name">ΣΩΜΑ</p>
+              <p className="ethos-name-latin">Soma</p>
               <p className="ethos-desc">
                 Reserved for luxury houses, cultural institutions, and heritage brands whose standing transcends the moment. We work at the precise intersection of legacy and longevity.
               </p>
             </div>
             <div className="ethos-item">
-              <p className="ethos-name">Pneuma</p>
+              <p className="ethos-name">ΠΝΕΥΜΑ</p>
+              <p className="ethos-name-latin">Pneuma</p>
               <p className="ethos-desc">
                 An independent editorial platform in development. The place where Aura and Soma converge. A magazine for the culture that quietly shapes both.
               </p>

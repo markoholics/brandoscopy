@@ -66,7 +66,7 @@ export default function StudioPage() {
         <div>
           <div style={{ position: "relative", aspectRatio: "3/4", background: "var(--stone-light)", marginBottom: "1.5rem" }}>
             <Image
-              src="/studio-1.jpg"
+              src="/studio-1.webp"
               alt="Brandoscopy studio"
               fill
               sizes="(max-width:900px) 100vw, 40vw"

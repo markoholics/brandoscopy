@@ -131,7 +131,7 @@ export default function HomePage() {
             <div className="ethos-item">
               <p className="ethos-name">Pneuma</p>
               <p className="ethos-desc">
-                An independent editorial platform in development — the place where Aura and Soma converge. A magazine for the culture that quietly shapes both.
+                An independent editorial platform in development. The place where Aura and Soma converge. A magazine for the culture that quietly shapes both.
               </p>
               <span className="ethos-tag">Forthcoming</span>
             </div>

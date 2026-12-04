@@ -40,7 +40,7 @@ export default function Practice() {
   return (
     <section className="practice wrap" id="services">
       <div className="list-head">
-        <h2>Five kinds of work.</h2>
+        <h2>Our portfolio of clientele.</h2>
         <p>The studio remains intentionally small: a tight team taking no more than a handful of commissions a year. This is not scalability. This is craft.</p>
       </div>
 

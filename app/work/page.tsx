@@ -19,7 +19,7 @@ export default function WorkPage() {
         <span className="section-label">Selected Work</span>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "2rem", flexWrap: "wrap" }}>
           <h1 className="t-h1" style={{ maxWidth: "16ch" }}>
-            A curated body of work<br />across people, brands<br />and <span>houses of enduring ambition.</span>
+            A curated body of work<br />across people, brands<br />and <span>houses of ambition.</span>
           </h1>
           <p style={{ fontSize: "1rem", lineHeight: 1.7, color: "#3a3a3a", maxWidth: "38ch", paddingBottom: "0.5rem" }}>
             A few names we can share.<br />A few names you will never read here.

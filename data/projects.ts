@@ -10,6 +10,8 @@ export type Project = {
   services: string[];
   hasImage: boolean;
   objectPosition?: string;
+  mobileContain?: boolean;   // use contain + containerBg on mobile so tall posters show fully
+  containerBg?: string;      // background colour behind the image in contain mode
 };
 
 export const projects: Project[] = [
@@ -44,7 +46,7 @@ export const projects: Project[] = [
     ],
     services: ["Brand Identity", "Spatial Narrative", "Editorial Direction"],
     hasImage: true,
-    objectPosition: "center 60%",
+    objectPosition: "center center",
   },
   {
     slug: "amusing-interior",

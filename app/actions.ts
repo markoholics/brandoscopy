@@ -99,7 +99,7 @@ export async function submitEnquiry(
       <tr><td style="padding:40px 48px;">
         <p style="margin:0 0 24px;font-size:22px;font-weight:700;color:#F7F5EF;letter-spacing:-0.02em;line-height:1.3;">Thank you, ${name}.</p>
         <p style="margin:0 0 20px;font-size:15px;color:rgba(247,245,239,0.7);line-height:1.75;">
-          Your enquiry has been received. We review every note personally and respond only when the fit is right — which means our replies, when they come, are worth waiting for.
+          Your enquiry has been received. We review every note personally and respond only when the fit is right. Our replies, when they come, are worth waiting for.
         </p>
         <p style="margin:0 0 20px;font-size:15px;color:rgba(247,245,239,0.7);line-height:1.75;">
           If your matter is time-sensitive, you are welcome to reach us directly at <a href="mailto:office@brandoscopy.in" style="color:#D73B1E;text-decoration:none;">office@brandoscopy.in</a>.

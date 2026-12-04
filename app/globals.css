@@ -475,6 +475,8 @@ button { font-family: inherit; cursor: pointer; }
 .work-card {
   display: block;
   color: inherit;
+  user-select: none;
+  -webkit-user-select: none;
 }
 .work-card-img {
   position: relative;

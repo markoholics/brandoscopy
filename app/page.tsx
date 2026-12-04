@@ -58,7 +58,7 @@ export default function HomePage() {
       <section className="hero">
         <div className="hero-content">
           <span className="hero-eyebrow">Mumbai · Est. 2017</span>
-          <h1 className="t-hero hero-headline">
+          <h1 className="hero-headline">
             We sculpt luxury<br />and personal<br /><em>brands.</em>
           </h1>
           <p className="hero-body">
@@ -66,18 +66,18 @@ export default function HomePage() {
             people and houses whose names already carry weight.
           </p>
           <div className="hero-actions">
-            <Link href="/contact" className="btn btn-vermilion">Begin a Project →</Link>
+            <Link href="/contact" className="btn btn-vermilion">Begin a Private Project →</Link>
             <Link href="/work" className="btn btn-primary">View Selected Work</Link>
           </div>
         </div>
         <div className="hero-visual">
           <div className="hero-circle" aria-hidden="true" />
-          <Image
-            src="/hero-marble.webp"
-            alt="A classical marble bust, gazing upward"
-            fill
-            priority
-            className="hero-image"
+          {/* Transparent PNG — no white box, natural marble sits above the halo */}
+          <img
+            src="/hero-marble-transparent.png"
+            alt="A classical Greek marble bust, gazing upward"
+            className="hero-sculpture"
+            loading="eager"
           />
         </div>
       </section>

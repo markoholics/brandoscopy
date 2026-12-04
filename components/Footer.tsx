@@ -71,12 +71,20 @@ export default function Footer() {
           <p style={{ fontSize: 11, color: "rgba(250,246,238,0.35)", letterSpacing: "0.06em" }}>
             © 2025 BrandoScopy. All rights reserved.
           </p>
-          <p
-            className="font-display"
-            style={{ fontSize: 12, color: "rgba(250,246,238,0.35)", letterSpacing: "0.08em", fontStyle: "italic" }}
-          >
-            Every client comes by introduction.
-          </p>
+          <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
+            <a
+              href="/privacy"
+              style={{ fontSize: 11, color: "rgba(250,246,238,0.35)", letterSpacing: "0.06em", textDecoration: "none", transition: "color 0.2s" }}
+            >
+              Privacy
+            </a>
+            <p
+              className="font-display"
+              style={{ fontSize: 12, color: "rgba(250,246,238,0.35)", letterSpacing: "0.08em", fontStyle: "italic" }}
+            >
+              Every client comes by introduction.
+            </p>
+          </div>
         </div>
       </div>
     </footer>

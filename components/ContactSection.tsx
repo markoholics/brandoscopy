@@ -79,7 +79,7 @@ export default function ContactSection() {
                 className="font-display"
                 style={{ fontSize: 18, fontStyle: "italic", fontWeight: 300, color: "#2c1215", lineHeight: 1.7 }}
               >
-                &ldquo;The studio takes no more than a handful of commissions a year. If you are here, someone already thought you belonged.&rdquo;
+                &ldquo;If you are here, someone already thought you belonged.&rdquo;
               </p>
             </div>
 
@@ -118,57 +118,66 @@ export default function ContactSection() {
 
           {/* Right column — form */}
           <div>
-            <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: 32 }}>
-              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24 }}>
-                <div>
-                  <label style={labelStyle}>Name *</label>
-                  <input required name="name" placeholder="Your name" style={inputStyle} />
-                </div>
-                <div>
-                  <label style={labelStyle}>Company</label>
-                  <input name="company" placeholder="Brand or project" style={inputStyle} />
-                </div>
+            <p
+              className="font-display"
+              style={{ fontSize: 20, fontStyle: "italic", fontWeight: 300, color: "#2c1215", marginBottom: 32 }}
+            >
+              Dear BrandoScopy,
+            </p>
+            <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: 28 }}>
+              <div>
+                <label style={labelStyle}>My name *</label>
+                <input required name="name" placeholder="Your full name" style={inputStyle} />
               </div>
 
               <div>
-                <label style={labelStyle}>Email *</label>
-                <input type="email" required name="email" placeholder="your@email.com" style={inputStyle} />
+                <label style={labelStyle}>Brand or project</label>
+                <input name="company" placeholder="Brand, project or organisation — optional" style={inputStyle} />
               </div>
 
               <div>
-                <label style={labelStyle}>Nature of engagement</label>
+                <label style={labelStyle}>I am writing about</label>
                 <select
                   name="engagement_type"
                   style={{ ...inputStyle, cursor: "pointer", appearance: "none" }}
                 >
-                  <option value="">Select one</option>
-                  <option>Celebrity Identity</option>
-                  <option>Founder Positioning</option>
-                  <option>Luxury House</option>
-                  <option>Heritage Brand</option>
-                  <option>Cultural Icon</option>
+                  <option value="">Select one — optional</option>
+                  <option>Celebrity identity</option>
+                  <option>Founder positioning</option>
+                  <option>Luxury house</option>
+                  <option>Heritage brand</option>
+                  <option>Cultural icon</option>
                   <option>Other</option>
                 </select>
               </div>
 
               <div>
-                <label style={labelStyle}>Tell us about the project</label>
+                <label style={labelStyle}>Here is what I hope to build</label>
                 <textarea
                   name="message"
-                  rows={5}
-                  placeholder="A brief description of who you are and what you are hoping to build..."
+                  rows={4}
+                  placeholder="What you are hoping to build — optional"
                   style={{ ...inputStyle, resize: "none", lineHeight: 1.7 }}
                 />
               </div>
 
+              <div>
+                <label style={labelStyle}>Contact details *</label>
+                <input type="email" required name="email" placeholder="Email or phone" style={inputStyle} />
+              </div>
+
+              <div>
+                <label style={labelStyle}>I was introduced by</label>
+                <input name="introduced_by" placeholder="Name of your introduction — optional" style={inputStyle} />
+              </div>
+
+              <div>
+                <label style={labelStyle}>Website</label>
+                <input name="website" placeholder="Your website — optional" style={inputStyle} />
+              </div>
+
               {status && (
-                <p
-                  style={{
-                    fontSize: 13,
-                    color: status.success ? "#5F101C" : "#c0392b",
-                    letterSpacing: "0.04em",
-                  }}
-                >
+                <p style={{ fontSize: 13, color: status.success ? "#5F101C" : "#c0392b", letterSpacing: "0.04em" }}>
                   {status.message}
                 </p>
               )}
@@ -191,7 +200,7 @@ export default function ContactSection() {
                   opacity: loading ? 0.7 : 1,
                 }}
               >
-                {loading ? "Sending…" : "Send Introduction →"}
+                {loading ? "Sending…" : "Send introduction →"}
               </button>
             </form>
           </div>

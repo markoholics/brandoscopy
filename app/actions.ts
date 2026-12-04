@@ -10,9 +10,11 @@ export async function submitContact(formData: FormData) {
   const email = formData.get("email") as string;
   const engagementType = formData.get("engagement_type") as string;
   const message = formData.get("message") as string;
+  const introducedBy = formData.get("introduced_by") as string;
+  const website = formData.get("website") as string;
 
   if (!name || !email) {
-    return { success: false, message: "Name and email are required." };
+    return { success: false, message: "Name and contact details are required." };
   }
 
   const { error } = await resend.emails.send({
@@ -29,20 +31,28 @@ export async function submitContact(formData: FormData) {
         <div style="background: #FAF6EE; padding: 40px;">
           <table style="width: 100%; border-collapse: collapse;">
             <tr>
-              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578; width: 140px;">Name</td>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578; width: 160px;">Name</td>
               <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 15px; color: #2c1215;">${name}</td>
             </tr>
             ${company ? `<tr>
-              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Company</td>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Brand / Project</td>
               <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 15px; color: #2c1215;">${company}</td>
             </tr>` : ""}
             <tr>
-              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Email</td>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Contact</td>
               <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 15px; color: #2c1215;"><a href="mailto:${email}" style="color: #5F101C;">${email}</a></td>
             </tr>
             ${engagementType ? `<tr>
-              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Engagement</td>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Enquiry</td>
               <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 15px; color: #2c1215;">${engagementType}</td>
+            </tr>` : ""}
+            ${introducedBy ? `<tr>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Introduction</td>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 15px; color: #2c1215;">${introducedBy}</td>
+            </tr>` : ""}
+            ${website ? `<tr>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578;">Website</td>
+              <td style="padding: 12px 0; border-bottom: 1px solid #EBC2BF; font-size: 15px; color: #2c1215;"><a href="${website}" style="color: #5F101C;">${website}</a></td>
             </tr>` : ""}
             ${message ? `<tr>
               <td style="padding: 16px 0; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #9a7578; vertical-align: top;">Project</td>

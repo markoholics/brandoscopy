@@ -210,11 +210,13 @@ export default function HomePage() {
 
             <div className="studio-preview-img">
               <Image
-                src="/studio-1.webp"
+                src="/studio-1.jpg"
                 alt="Brandoscopy studio, a creative editorial workspace"
                 fill
+                priority
+                quality={100}
                 sizes="(max-width:900px) 100vw, 50vw"
-                style={{ objectFit: "cover", filter: "grayscale(100%)" }}
+                style={{ objectFit: "cover", objectPosition: "center center", filter: "grayscale(100%)" }}
               />
             </div>
           </div>

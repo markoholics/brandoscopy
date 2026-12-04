@@ -75,8 +75,7 @@ export default function HomePage() {
           <Image
             src="/hero-marble.webp"
             alt="A classical marble bust, gazing upward"
-            width={500}
-            height={650}
+            fill
             priority
             className="hero-image"
           />

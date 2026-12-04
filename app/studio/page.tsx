@@ -27,10 +27,10 @@ export default function StudioPage() {
       <div className="studio-page-body container">
         <div className="studio-page-story">
           <p>
-            Brandoscopy was founded in Mumbai in 2017 with a single conviction: that
-            the most consequential personal and institutional brands in India were being
-            systematically underserved, dressed up in trends and templates when they
-            deserved something built to last.
+            Brandoscopy is an independent brand atelier in Mumbai, founded by Mohammad H. Rahman.
+            Established in 2017 with a single conviction: that the most consequential personal
+            and institutional brands in India were being systematically underserved, dressed up
+            in trends and templates when they deserved something built to last.
           </p>
           <p>
             Over eight years, we have worked with more than sixty names across Indian

@@ -24,10 +24,10 @@ export default function SiteFooter() {
 
           <div className="footer-col">
             <p className="footer-col-label">Services</p>
-            <Link href="/services">Personal Brand</Link>
-            <Link href="/services">Celebrity Identity</Link>
-            <Link href="/services">Luxury Brand</Link>
-            <Link href="/services">Reputation</Link>
+            <Link href="/services">Brand Identity</Link>
+            <Link href="/services">Personal Branding</Link>
+            <Link href="/services">Digital Experiences</Link>
+            <Link href="/services">Brand Stewardship</Link>
           </div>
 
           <div className="footer-col">

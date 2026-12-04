@@ -59,15 +59,15 @@ export default function HomePage() {
         <div className="hero-content">
           <span className="hero-eyebrow">Mumbai · Est. 2017</span>
           <h1 className="t-hero hero-headline">
-            Reputation<br />by<br /><em>Design.</em>
+            We sculpt luxury<br />and personal<br /><em>brands.</em>
           </h1>
           <p className="hero-body">
-            A specialist brand studio working with celebrities, founders, and luxury
-            houses to build identities and reputations that endure.
+            An independent brand atelier shaping identities and reputations for the
+            people and houses whose names already carry weight.
           </p>
           <div className="hero-actions">
             <Link href="/contact" className="btn btn-primary">Begin a Project →</Link>
-            <Link href="/work" className="btn btn-ghost">View Selected Work</Link>
+            <Link href="/work" className="hero-secondary-cta">View Selected Work</Link>
           </div>
         </div>
         <div className="hero-visual">

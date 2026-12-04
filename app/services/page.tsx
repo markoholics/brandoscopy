@@ -10,23 +10,23 @@ export const metadata: Metadata = {
 const services = [
   {
     num: "01",
-    name: "Personal Brand Architecture",
-    desc: "For founders, executives, and emerging figures who need a coherent identity strategy: not just a polished bio and a logo, but a full narrative framework that positions them precisely within their industry and beyond.",
+    name: "Brand Identity",
+    desc: "A complete identity system for businesses, luxury houses, and lifestyle brands. Visual language, editorial direction, and brand architecture built with rigour and designed to endure well beyond the season.",
   },
   {
     num: "02",
-    name: "Celebrity & Public Figure Identity",
-    desc: "Full brand architecture for Indian television names, film actors, and cultural figures. We build the systems (visual, editorial, strategic) that allow talent to operate with intention at every level of their public life.",
+    name: "Personal Branding",
+    desc: "Full brand architecture for founders, executives, celebrities, and public figures. We build the strategic and visual systems that allow exceptional people to operate with intention at every level of their public life.",
   },
   {
     num: "03",
-    name: "Luxury Brand Identity",
-    desc: "Brand identity and editorial direction for hospitality groups, interiors studios, fashion houses, and lifestyle brands that sit at the top of their category. We build identities worthy of the work they represent.",
+    name: "Digital Experiences",
+    desc: "Digital presence designed with the same rigour as the identity itself. Strategy, editorial direction, and digital architecture for the names who understand that the medium carries as much meaning as the message.",
   },
   {
     num: "04",
-    name: "Reputation Management & Strategy",
-    desc: "Long-horizon reputation strategy for public figures and organisations navigating complex environments. We work quietly, with discretion, to build, protect, and restore reputations that matter.",
+    name: "Brand Stewardship",
+    desc: "Long-horizon advisory and brand management. We work quietly alongside our clients to protect, develop, and compound the reputation they have built. The most consequential work begins after the identity launches.",
   },
 ];
 

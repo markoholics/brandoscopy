@@ -319,8 +319,17 @@ button { font-family: inherit; cursor: pointer; }
   height: clamp(360px, 50vw, 700px);
   object-fit: cover;
   object-position: center top;
-  filter: grayscale(100%);
 }
+.hero-secondary-cta {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--charcoal);
+  text-decoration: none;
+  border-bottom: 1px solid var(--charcoal);
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.hero-secondary-cta:hover { color: var(--vermilion); border-color: var(--vermilion); }
 
 @media (max-width: 900px) {
   .hero {

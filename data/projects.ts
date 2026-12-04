@@ -34,7 +34,7 @@ export const projects: Project[] = [
     category: "Luxury Brand",
     year: "2024",
     image: "/bombay-dreams.jpg",
-    alt: "A close portrait of a man looking down. Image copyright of Bombay Dreams.",
+    alt: "Bombay Dreams brand poster: bold typographic BOMBAY DREAMS on red, with a seated figure in streetwear.",
     brief: "Brand identity and spatial narrative for a boutique celebrity management agency rooted in the spirit of Bombay.",
     story: [
       "Bombay Dreams is a boutique celebrity management agency that carries the spirit of its city: mercurial, ambitious, and deeply human. They needed a brand identity that matched the calibre of the names they represented.",
@@ -81,8 +81,8 @@ export const projects: Project[] = [
     name: "House of Dhatu",
     category: "Luxury Craft & Lifestyle",
     year: "2025",
-    image: "/house-of-dhatu.jpg",
-    alt: "Golden brass ceremonial vessels from House of Dhatu, a luxury Indian craft and lifestyle brand.",
+    image: "/house-of-dhatu.webp",
+    alt: "Two brushed brass wave-form bowls by House of Dhatu, against a warm neutral background.",
     brief: "A modern Indian lifestyle brand rooted in craft, material and timeless design.",
     story: [
       "House of Dhatu occupies a rare position: a modern Indian luxury brand that derives its authority entirely from the depth of its craft. In a market awash with superficial luxury, that authenticity is an extraordinary asset.",

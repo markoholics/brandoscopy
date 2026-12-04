@@ -65,7 +65,10 @@ export default async function CaseStudyPage({
             </dl>
           </div>
 
-          <div className="case-split-img">
+          <div
+            className={`case-split-img${project.mobileContain ? " case-split-img--contain" : ""}`}
+            style={project.containerBg ? { "--case-bg": project.containerBg } as React.CSSProperties : undefined}
+          >
             {project.hasImage ? (
               <Image
                 src={project.image}

@@ -986,6 +986,15 @@ button { font-family: inherit; cursor: pointer; }
 @media (max-width: 900px) {
   .case-split-hero { grid-template-columns: 1fr; min-height: auto; }
   .case-split-img { aspect-ratio: 3/2; }
+  .case-split-img--contain {
+    aspect-ratio: auto;
+    min-height: 90vw;
+    background: var(--case-bg, var(--stone-light));
+  }
+  .case-split-img--contain img {
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
   .case-split-text { padding: 3rem var(--gutter); }
   .case-meta-hero { grid-template-columns: 1fr 1fr; }
   .case-body { grid-template-columns: 1fr; gap: 3rem; }

@@ -139,7 +139,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Selected Work ── */
+      {/* ── Selected Work ── */}
       <section className="work-section">
         <div className="container">
           <span className="section-label">Selected Work</span>

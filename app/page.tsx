@@ -1,23 +1,22 @@
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import PrinciplesSection from "@/components/PrinciplesSection";
-import WorkSection from "@/components/WorkSection";
-import ServicesSection from "@/components/ServicesSection";
-import StudioSection from "@/components/StudioSection";
-import ContactSection from "@/components/ContactSection";
+import Header from "@/components/Header";
+import Roll from "@/components/Roll";
+import Rule from "@/components/Rule";
+import Practice from "@/components/Practice";
+import Studio from "@/components/Studio";
+import Introduction from "@/components/Introduction";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
     <>
-      <Navbar />
-      <main>
-        <HeroSection />
-        <PrinciplesSection />
-        <WorkSection />
-        <ServicesSection />
-        <StudioSection />
-        <ContactSection />
+      <a className="skip" href="#main">Skip to content</a>
+      <Header />
+      <main id="main">
+        <Roll />
+        <Rule />
+        <Practice />
+        <Studio />
+        <Introduction />
       </main>
       <Footer />
     </>
